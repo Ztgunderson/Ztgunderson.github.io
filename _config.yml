@@ -1,6 +1,7 @@
 title: Zachary Gunderson
 # description: AI-drafted; replace with your words (search/social preview text).
-description: "Edge AI engineer working on AI safety: a sourced timeline of my work, research, leadership, and advocacy."
+# Previous: "Edge AI engineer working on AI safety: a sourced timeline of my work, research, leadership, and advocacy."
+description: "Software engineer working on software mechanisms for verifying compute, so AI pauses can be respected without blind trust."
 markdown: kramdown
 github_url: https://github.com/Ztgunderson
 linkedin_url: https://www.linkedin.com/in/zachary-gunderson/

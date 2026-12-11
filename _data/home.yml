@@ -8,13 +8,16 @@
 # monitoring methods and red team evaluations to build intervention methods and standards for Physical AI Control."
 # Previous (Oct 14): "Make sure edge robots are monitored, because continual
 # learning and automated data collection make traditional AI safety risks worse."
-mission: "Edge AI engineer working on AI safety. Creating monitoring methods and evaluations for robotics and agents."
+# Dec 11 rebrand: built from Zach's grant answers (his phrasing, lightly trimmed).
+# Previous (Oct 16): "Edge AI engineer working on AI safety. Creating monitoring methods and evaluations for robotics and agents."
+mission: "Software mechanisms for verifying compute, so pauses can be respected and not rely on blind trust."
 # "Now" banner (Neel Nanda pins one call to action above everything). Your words.
 # e.g. what you're doing this month + one ask. Leave text blank to hide.
+# Dec 11: Zach's words from his grant answers.
 now:
-  text: ""
-  link_label: ""
-  link_url: ""
+  text: "Developing exotic training experiments and measuring how software verification induces setbacks: short, lean trials preparing for compute I reserved at Side Channel in the beginning of 2027."
+  link_label: "AI Verification Observatory"
+  link_url: "https://github.com/ai-verification-observatory"
 
 # The headline people see first (max ~10 words). Current site headline kept for now.
 # Draft (AI-written, removed): "Edge AI engineer working on AI safety". Blank = your name shows.
@@ -23,13 +26,17 @@ headline: ""
 # ~75 spoken words: problem -> what I do -> one proof ("first"/result) -> why me -> the ask.
 # 30-SECOND PITCH: three points, your words, ~25 words each (~75 spoken words total).
 pitch:
-  # Oct 16, your words verbatim (spelling fixes only: Transiioning -> Transitioning).
-  who_i_am: "Edge AI engineer working on Physical AI safety for Generalist Robotics. Track record of deploying computer vision projects in production. Researcher on Physical AI Safety through <a href=\"/#projects\">hackathons</a>, <a href=\"/publications/#writing\">workshop papers</a>, and <a href=\"/publications/#projects\">public code</a>."
+  # Dec 11: Zach's words from his grant answers; last sentence keeps his Oct 16 background line.
+  # Previous (Oct 16): "Edge AI engineer working on Physical AI safety for Generalist Robotics. Track record of deploying
+  # computer vision projects in production. Researcher on Physical AI Safety through hackathons, workshop papers, and public code."
+  who_i_am: "Software engineer working on software mechanisms for verifying compute. I am centering my efforts on the <a href=\"https://github.com/ai-verification-observatory\">AI Verification Observatory</a>, a collaboration between experts around the world (like GPAI and Lucid Computing), and I am mentored by Paul Wang. Before this: a track record of deploying computer vision projects in production, and Physical AI Safety research through <a href=\"/#projects\">hackathons</a>, <a href=\"/publications/#writing\">workshop papers</a>, and <a href=\"/publications/#projects\">public code</a>."
   # Shown as "What I do". Previous one-liner (Oct 15 v2): "Using edge based small trusted models to monitor misalignment or
   # prevent misuse on cloud models and RFM in generalist robotic tasks."
-  scope: "I build monitoring methods and evaluations to improve AI oversight deployed in robotics and agent systems."
-  # Oct 16 v2, your words (spelling fixes only: foudnation, creaing, polcies, evaultion).
-  how_i_can_help: "If you are building simulations to monitor robotic foundation models or agentic systems creating policies for robotic movements, I can help ensure AI safety test cases are monitored through system one auditing methods, baseline ML methods, and better evaluation designs."
+  # Dec 11: Zach's words. Previous (Oct 16): "I build monitoring methods and evaluations to improve AI oversight deployed in robotics and agent systems."
+  scope: "Half my effort goes to exploring how exotic training methods impact software compute verification (a red teaming activity with only 1–2 people in the world working on it), and half to resource exhaustion, a documented software mechanism for verifying compute and ensuring it is not used for frontier training."
+  # Dec 11: Zach's words from his grant answers.
+  how_i_can_help: "I take an engineering and entrepreneurial stance into a heavily pure-math field, bringing together the policy lens and the math side of what needs to be explored, so governance regimes regulating frontier compute can be based on trusted verification, traceable using software means without the need for physical server retrofitting."
+  # Previous (Oct 16 v2): "If you are building simulations to monitor robotic foundation models or agentic systems creating policies for robotic movements, I can help ensure AI safety test cases are monitored through system one auditing methods, baseline ML methods, and better evaluation designs."
 
 # Scope: one sentence on what you work on, then 2-4 short "in" and "not now" items.
 # Your Oct 14 draft, to edit or replace: "Make sure edge robots are monitored, because

@@ -12,6 +12,19 @@
 #   show: false hides a project entirely (use for anything under review/anonymous).
 # Text marked "(from site)" is copied from your existing timeline entries.
 
+- id: ai-verification-observatory
+  repo: "https://github.com/ai-verification-observatory"
+  top: true
+  more: false
+  title: "Software compute verification (AI Verification Observatory)"
+  area: Compute verification
+  status: in progress
+  # Zach's words from his Dec grant answers.
+  finding: "Developing exotic training experiments and measuring how software verification induces setbacks, alongside resource exhaustion as a software mechanism for verifying compute is not used for frontier training."
+  show: true
+  links:
+    - { label: Memory exhaustion PoC, url: "https://github.com/ai-verification-observatory/poc-memory-exhaustion" }
+
 - id: seen-vs-followed
   repo: "https://github.com/I-Spy-Robot/seen-vs-followed"
   top: true
@@ -79,7 +92,8 @@
 
 - id: tutor-steering
   repo: "https://github.com/Ztgunderson/stance-drift"
-  top: true   # CHECK: stance-drift repo matched to this card (same Apart project link)
+  top: false   # Dec 11: moved off the home page to make room for compute verification
+  more: true
   title: "Stance drift in multi-turn agent conversations and steering"
   area: Steering / interpretability
   status: complete
