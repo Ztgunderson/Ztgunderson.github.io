@@ -36,12 +36,17 @@
   - spartan-embroidery
 - id: safety-gov
   title: Technical governance
-  headline: Engineer working on technical AI governance
-  subtitle: 'I''ve deployed AI on real hardware, and now I work on how to verify and govern it: training in compute verification and AI forecasting, evaluation research on how AI agents behave, and organizing with lawmakers on AI policy.
+  # Dec 11 rebrand, from Zach's grant answers. Previous headline: "Engineer working on technical AI governance".
+  headline: Software engineer working on compute verification
+  # Previous subtitle: "I've deployed AI on real hardware, and now I work on how to verify and govern it: training in compute
+  # verification and AI forecasting, evaluation research on how AI agents behave, and organizing with lawmakers on AI policy."
+  subtitle: 'I research software mechanisms for verifying hardware, so pauses can be respected and not rely on blind trust. I''m centering my efforts on the AI Verification Observatory, a collaboration between experts around the world (like GPAI and Lucid Computing), mentored by Paul Wang. Half my effort goes to how exotic training methods impact software compute verification, and half to resource exhaustion.
 
     '
   intros:
-    now: 'Since July 2026 I''ve worked on AI safety full time, with a focus on technical governance: compute verification and AI futures training, evaluation research, coaching others through AI Control, and organizing on AI policy in Wisconsin.
+    # Previous: "Since July 2026 I've worked on AI safety full time, with a focus on technical governance: compute verification
+    # and AI futures training, evaluation research, coaching others through AI Control, and organizing on AI policy in Wisconsin."
+    now: 'Since July 2026 I''ve worked on AI safety full time, and I''ve narrowed my path to software compute verification. I bring an engineering and entrepreneurial stance to a heavily pure-math field, bringing together the policy lens and the math side of what needs to be explored. Along the way: compute verification and AI futures training, evaluation research, coaching others through AI Control, and AI advocacy to lawmakers.
 
       '
     engineering: 'The technical grounding: GPU computing, regulated medical-device software, production computer vision, and my start in AI safety through WAISI. Plus my first time advocating to lawmakers at the Wisconsin State Capitol.
