@@ -12,6 +12,16 @@
 # 5. venue: Substack | LessWrong | EA Forum | other.  image: optional cover, e.g. assets/posts/x.jpg
 
 - status: published
+  title: "Here is what I think about rash software compute verification strategy"
+  section: Governance
+  venue: Substack
+  date: "2026-12-16"
+  url: "https://zacharygunderson.substack.com/p/here-is-what-i-think-about-rash-software"
+  summary: "With timelines being short, so should your intro to software mechanisms for compute verification!"   # your standfirst from the post
+  image: ""
+  top: true
+
+- status: published
   title: "Who/What/Where/How of Compute Verification"
   section: Governance
   venue: LessWrong
