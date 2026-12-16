@@ -13,7 +13,7 @@
 # Dec 16 2026, your words.
 mission: "\u201CWe should trust but verify frontier labs with software verification regimes!\u201D"
 # The paragraph under the mission line. Your words, Dec 16 2026 (spelling and grammar fixes only). Blank = hidden.
-why: "Race dynamics and low penalties, set against the jackpot of superintelligence, favor those who race ahead. We cannot build policies that rely on traditional human labor and trust that actors will work in good faith. It could take only one executive with a powerful AI model to steer the direction of the future, but with verification we can begin to detect fraud and create an assurance-game dynamic for frontier labs. I recommend trusting frontier developers, with one safeguard: a software verification system that streams information to third-party auditors acting on behalf of government agencies."
+why: "Race dynamics and low penalties, set against the jackpot of superintelligence, favor those who race ahead. We cannot build policies that rely on traditional human labor and trust that actors will work in good faith. It could take only one executive with a powerful AI model to steer the direction of the future, but with verification we can begin to detect fraud and create an assurance-game dynamic for frontier labs. I recommend trusting frontier developers, with safeguards: a software verification system that streams information to third-party auditors acting on behalf of government agencies, and that over time evolves into hardware verification regimes and software using cryptographic proofs."
 # "Now" banner (Neel Nanda pins one call to action above everything). Your words.
 # e.g. what you're doing this month + one ask. Leave text blank to hide.
 now:
