@@ -30,7 +30,7 @@ pitch:
   # Oct 16, your words verbatim (spelling fixes only: Transiioning -> Transitioning).
   # Previous who_i_am (Oct 16, your words): "Edge AI engineer working on Physical AI safety for Generalist Robotics. ..."
   # draft (AI), Dec 16 2026 for who_i_am, scope and how_i_can_help:
-  who_i_am: "Hardware and edge AI engineer working on compute verification, mentored by Paul Wang, and a constituent advocate with ControlAI Wisconsin. Earlier research on <a href=\"/#projects\">monitoring agents and robots</a>."
+  who_i_am: "Hardware and edge AI engineer working on compute verification, mentored by Paul Wang, and a constituent advocate with the <a href=\"https://act.controlai.org/groups/wisconsin\">ControlAI Wisconsin Citizen Group</a>. Earlier research on <a href=\"/#projects\">monitoring agents and robots</a>."
   old_who_i_am: "Edge AI engineer working on Physical AI safety for Generalist Robotics. Track record of deploying computer vision projects in production. Researcher on Physical AI Safety through <a href=\"/#projects\">hackathons</a>, <a href=\"/publications/#writing\">workshop papers</a>, and <a href=\"/publications/#projects\">public code</a>."
   # Shown as "What I do". Previous one-liner (Oct 15 v2): "Using edge based small trusted models to monitor misalignment or
   # prevent misuse on cloud models and RFM in generalist robotic tasks."
@@ -75,7 +75,7 @@ photo: "assets/headshot.jpg"
 bio: ""
 # Third-person short bio for talk intros, Substack, programs (others can copy it). 3-5 sentences.
 # draft (AI), Dec 16 2026: same text as the Institute for the AI Century bio.
-short_bio: "Zachary Gunderson is a computer engineer working on compute verification: checking what AI hardware is used for without trusting whoever runs it, so that a pause or international agreement can be enforced. Mentored by Paul Wang, he red-teams software verification mechanisms against low-communication distributed training and works on resource accounting for spare GPU capacity. He brings hands-on hardware experience, from PCB and FPGA design to production edge AI, and meets federal offices as a constituent advocate with ControlAI's Wisconsin group. He writes on LessWrong and holds a B.S. in Computer Engineering from UW–Madison."
+short_bio: "Zachary Gunderson is a computer engineer working on compute verification: checking what AI hardware is used for without trusting whoever runs it, so that a pause or international agreement can be enforced. Mentored by Paul Wang, he red-teams software verification mechanisms against low-communication distributed training and works on resource accounting for spare GPU capacity. He brings hands-on hardware experience, from PCB and FPGA design to production edge AI, and meets federal offices as a constituent advocate with the ControlAI Wisconsin Citizen Group. He writes on LessWrong and holds a B.S. in Computer Engineering from UW–Madison."
 # CV link (PDF or Google Doc). Blank = hidden.
 cv_url: "/assets/Gunderson_Zachary_CV.pdf"
 # One instruction per audience (Hanna separates PhD applicants vs undergrads).

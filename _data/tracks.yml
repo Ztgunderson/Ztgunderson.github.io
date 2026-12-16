@@ -230,15 +230,15 @@
   - advocacy
   - ai-safety
   - governance
-  title: ControlAI Wisconsin action group
-  summary: Member of ControlAI's Wisconsin citizens' group, which meets to track local AI news and take action with state and federal representatives on AI safety.
+  title: ControlAI Wisconsin Citizen Group
+  summary: Member of the ControlAI Wisconsin Citizen Group, which meets to track local AI news and take action with state and federal representatives on AI safety.
   start: 2026-09
   end: ''
   color: t1
   status: sourced
   sources:
-  - label: ControlAI Wisconsin group
-    url: https://act.controlai.org/groups/controlai-citizens-wisconsin
+  - label: ControlAI Wisconsin Citizen Group
+    url: https://act.controlai.org/groups/wisconsin
 - id: aisap
   chapter: now
   category: advocacy
@@ -270,7 +270,7 @@
   - field-building
   - entrepreneurship
   title: Layterms, a nonpartisan walk-through museum of AI
-  summary: My grassroots AI safety education project, alongside organizing with ControlAI Wisconsin and AISAP. I'm building Layterms for everyday voters. It has plain-language rooms on AGI, forecasting, how AI is trained, compute, and verifying secret AI projects, interactive toy models, and a vote on two real proposals in Congress.
+  summary: My grassroots AI safety education project, alongside organizing with the ControlAI Wisconsin Citizen Group and AISAP. I'm building Layterms for everyday voters. It has plain-language rooms on AGI, forecasting, how AI is trained, compute, and verifying secret AI projects, interactive toy models, and a vote on two real proposals in Congress.
   start: 2026-09
   end: ''
   status: sourced
