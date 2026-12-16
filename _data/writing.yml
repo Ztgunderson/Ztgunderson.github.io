@@ -12,6 +12,26 @@
 # 5. venue: Substack | LessWrong | EA Forum | other.  image: optional cover, e.g. assets/posts/x.jpg
 
 - status: published
+  title: "Who/What/Where/How of Compute Verification"
+  section: Governance
+  venue: LessWrong
+  date: "2026-11-27"
+  url: "https://www.lesswrong.com/posts/isY2zw4fQSRLooMfL/who-what-where-how-of-compute-verification"
+  summary: ""   # your words, one line
+  image: ""
+  top: true
+
+- status: published
+  title: "Why AI is not a Smart Fridge"
+  section: Governance
+  venue: LessWrong
+  date: "2026-11-18"
+  url: "https://www.lesswrong.com/posts/9A7rBrbG4hP6JgthX/why-ai-is-not-a-smart-fridge"
+  summary: ""   # your words, one line
+  image: ""
+  top: true
+
+- status: published
   # CHECK: title was guessed from the URL slug, and the date is unconfirmed. Fix both.
   title: "How robotics could speed up the intelligence explosion"
   section: Physical AI Safety
@@ -20,7 +40,7 @@
   url: "https://zacharygunderson.substack.com/p/how-robotics-could-speed-up-the-intelligence"
   summary: ""
   image: ""
-  top: true
+  top: false   # Dec 16: compute verification pieces lead now
 
 - status: published
   title: "Layterms"
