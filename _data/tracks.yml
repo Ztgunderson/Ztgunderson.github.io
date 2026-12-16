@@ -250,7 +250,7 @@
   - ai-safety
   - field-building
   title: AI Safety Awareness Project
-  summary: Volunteer with AISAP, which runs community workshops that explain AI safety to the public.
+  summary: Volunteer with AISAP, which runs community workshops that explain AI safety to the public. Ran my first public-awareness workshop, "Where is AI in 2026 and Where is it Going?", at Madison Public Library, with 16 people attending.
   start: 2026-09
   end: ''
   color: t7
@@ -258,6 +258,8 @@
   sources:
   - label: AI Safety Awareness Project
     url: https://aisafetyawarenessproject.org/
+  - label: Workshop event page (Luma)
+    url: https://luma.com/aisap-fyd5
 - id: layterms
   chapter: now
   category: advocacy

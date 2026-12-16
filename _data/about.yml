@@ -3,16 +3,16 @@
 
 headline: "Zachary Gunderson"
 # draft (AI), Dec 16 2026, built from your timeline tracks: reword in your own words.
-bio: "I'm a computer engineer from Madison, Wisconsin. I studied computer engineering and computer sciences at UW–Madison, worked in embedded test engineering, and founded Gundy Neural Designs, where I shipped a production computer-vision system. Since July 2026 I've worked full time on AI safety, mostly on compute verification and advocacy."
+bio: "I'm a computer engineer from Madison, Wisconsin. I studied computer engineering and computer sciences at UW–Madison, worked in embedded test engineering, and founded Gundy Neural Designs, where I shipped a production computer-vision system. Since July 2026 I've worked full time on AI safety: compute verification research, public-awareness workshops, and facilitating AI safety courses."
 
 # One card per side of your work. Order = order on the page.
 sides:
   - title: "AI safety"
-    blurb: "Compute verification research, mentored by Paul Wang, and federal advocacy with the ControlAI Wisconsin Citizen Group."
+    blurb: "Compute verification research mentored by Paul Wang, public-awareness workshops with AISAP, and facilitating Lens Academy's AI Control course."
     url: "/ai-safety/"
     label: "AI safety page"
   - title: "Technical governance"
-    blurb: "Compute verification and AI futures training, evaluation research, and AI policy organizing, as a timeline."
+    blurb: "Compute verification and AI futures training and evaluation research, shown as a timeline."
     url: "/safety-gov/"
     label: "Technical governance view"
   - title: "Founder"
@@ -24,7 +24,7 @@ sides:
     url: "/publications/#projects"
     label: "Projects and code"
   - title: "Writing"
-    blurb: "Posts on LessWrong and Substack about compute verification, advocacy and physical AI safety."
+    blurb: "Posts on LessWrong and Substack about compute verification, AI and society, and physical AI safety."
     url: "/writing/"
     label: "All writing"
 
