@@ -1,120 +1,34 @@
 ---
 layout: default
 title: Home
-description: ""  # your words; blank falls back to _config.yml description
+description: "Zachary Gunderson: computer engineer, founder, and AI safety researcher working on compute verification."
 ---
-{% assign h = site.data.home %}
-{% assign live_posts = site.data.writing | where: "status", "published" | where_exp: "w", "w.url != ''" | where_exp: "w", "w.title != ''" %}
-{% assign titled = site.data.projects | where_exp: "p", "p.title != ''" %}
+{% assign a = site.data.about %}{% assign h = site.data.home %}
 <section class="intro{% if h.photo != "" %} has-photo{% endif %}">
   {% if h.photo != "" %}<img class="headshot" src="{{ h.photo | relative_url }}" alt="{{ site.title }}" width="140" height="140">{% endif %}
-  {% if h.headline != "" %}<h1>{{ h.headline }}</h1>{% if h.mission != "" %}<p class="mission">{{ h.mission }}</p>{% endif %}
-  {% elsif h.mission != "" %}<h1 class="mission">{{ h.mission }}</h1>
-  {% else %}<h1>{{ site.title }}</h1>{% endif %}
-  {% if h.pitch.who_i_am != "" or h.pitch.scope != "" or h.pitch.how_i_can_help != "" %}
-  <dl class="pitch3">
-    {% if h.pitch.who_i_am != "" %}<dt>Who I am</dt><dd>{{ h.pitch.who_i_am }}</dd>{% endif %}
-    {% if h.pitch.scope != "" %}<dt>What I do</dt><dd>{{ h.pitch.scope }}</dd>{% endif %}
-    {% if h.pitch.how_i_can_help != "" %}<dt>How I can help you</dt><dd>{{ h.pitch.how_i_can_help }}</dd>{% endif %}
-  </dl>
-  {% endif %}
-  {% if h.bio != "" %}<p class="bio">{{ h.bio }}</p>{% endif %}
-  {% if h.cv_url != "" %}<p class="card-links"><a href="{{ h.cv_url }}">CV</a></p>{% endif %}
-  <p class="jump">
-    {% if h.scope.in.size > 0 or h.scope.not_now.size > 0 %}<a href="#scope">Scope</a>{% endif %}
-    {% if h.how_i_can_help.size > 0 or h.looking_for.size > 0 %}<a href="#help">How I can help you</a>{% endif %}
-    {% if live_posts.size > 0 %}<a href="#writing">Writing</a>{% endif %}
-    <a href="#projects">Projects</a>
-    <a href="{{ '/publications/' | relative_url }}">Publications</a>
-    <a href="#contact">Connect with me</a>
-  </p>
+  <h1>{{ a.headline }}</h1>
+  {% if a.bio != "" %}<p class="why">{{ a.bio }}</p>{% endif %}
 </section>
-
-{% if h.now.text != "" %}
-<aside class="now" aria-label="Now">
-  <strong>Now</strong> {{ h.now.text }}{% if h.now.link_url != "" %} <a href="{{ h.now.link_url }}">{{ h.now.link_label | default: "More" }}</a>{% endif %}
-</aside>
-{% endif %}
-
-{% if h.scope.in.size > 0 or h.scope.not_now.size > 0 %}
-<section class="home-sec" id="scope">
-  <h2>Scope</h2>
-  <div class="two-col">
-    {% if h.scope.in.size > 0 %}<div><h3>Working on</h3><ul>{% for i in h.scope.in %}<li>{{ i }}</li>{% endfor %}</ul></div>{% endif %}
-    {% if h.scope.not_now.size > 0 %}<div><h3>Not right now</h3><ul>{% for i in h.scope.not_now %}<li>{{ i }}</li>{% endfor %}</ul></div>{% endif %}
+<section class="home-sec">
+  <h2>Where to go</h2>
+  <div class="sides">
+  {% for s in a.sides %}
+    <a class="side-card" href="{{ s.url | relative_url }}">
+      <h3>{{ s.title }}</h3>
+      <p>{{ s.blurb }}</p>
+      <span class="side-link">{{ s.label }} &rarr;</span>
+    </a>
+  {% endfor %}
   </div>
 </section>
-{% endif %}
-
-{% if h.how_i_can_help.size > 0 or h.looking_for.size > 0 %}
-<section class="home-sec" id="help">
-  <div class="two-col">
-    {% if h.how_i_can_help.size > 0 %}<div><h2>How I can help you</h2><ul>{% for i in h.how_i_can_help %}<li>{{ i }}</li>{% endfor %}</ul></div>{% endif %}
-    {% if h.looking_for.size > 0 %}<div><h2>What I'm looking for</h2><ul>{% for i in h.looking_for %}<li>{{ i }}</li>{% endfor %}</ul></div>{% endif %}
-  </div>
+{% if a.personal != "" %}
+<section class="home-sec">
+  <h2>Outside work</h2>
+  <p>{{ a.personal }}</p>
 </section>
 {% endif %}
-
-{% if h.audiences.size > 0 %}
-<section class="home-sec" id="work-with-me">
-  <dl class="audiences">{% for a in h.audiences %}<dt>{{ a.who }}</dt><dd>{{ a.how }}</dd>{% endfor %}</dl>
+<section class="home-sec">
+  <h2>Full history</h2>
+  {% include stream-tabs.html current="" %}
 </section>
-{% endif %}
-
-{% assign top_w = live_posts | where: "top", true %}
-{% assign top_p = site.data.papers | where_exp: "p", "p.show" | where_exp: "p", "p.title != ''" | where: "top", true %}
-{% if top_w.size == 0 and top_p.size == 0 %}{% assign top_w = live_posts %}{% endif %}
-{% if top_w.size > 0 or top_p.size > 0 %}
-<section class="home-sec" id="writing">
-  <h2>Writing</h2>
-  <ul class="writing">{% assign n = 0 %}
-    {% for p in top_p %}{% if n < 3 %}{% include paper-item.html p=p %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
-    {% for w in top_w %}{% if n < 3 %}{% include post-item.html w=w %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
-  </ul>
-  <p class="card-links"><a href="{{ '/publications/' | relative_url }}#writing">All writing</a></p>
-  <p><a class="social-btn subscribe" href="{{ h.contact.substack }}">{% include icons/substack.svg %}<span>Subscribe on Substack</span></a></p>
-</section>
-{% endif %}
-
-{% assign top_proj = site.data.projects | where: "top", true %}
-{% assign pc = 0 %}{% for p in top_proj %}{% if p.show %}{% if p.title != "" or p.repo != "" %}{% assign pc = pc | plus: 1 %}{% endif %}{% endif %}{% endfor %}
-{% if pc > 0 %}
-<section class="home-sec" id="projects">
-  <h2>Projects</h2>
-  <div class="cards">{% assign n = 0 %}
-  {% for p in top_proj %}{% if p.show and n < 3 %}{% if p.title != "" or p.repo != "" %}{% assign n = n | plus: 1 %}
-    {% assign repo_name = p.repo | split: "/" | last %}
-    <article class="card feature">
-      <p class="card-meta">{{ p.area }} · <span class="status">{{ p.status }}</span></p>
-      <h3>{% if p.title != "" %}{{ p.title }}{% else %}{{ repo_name }}{% endif %}</h3>
-      {% if p.finding != "" %}<p>{{ p.finding }}</p>{% endif %}
-      <p class="card-links">{% assign live = p.links | where_exp: "l", "l.url != ''" %}{% for l in live %}{% if l.url != p.repo %}<a href="{{ l.url }}">{{ l.label }}</a>{% endif %}{% endfor %}{% if p.repo != "" %}<a class="repo-link" href="{{ p.repo }}">{% include icons/github.svg %} {{ repo_name }}</a>{% endif %}</p>
-    </article>
-  {% endif %}{% endif %}{% endfor %}
-  </div>
-  <p class="card-links"><a href="{{ '/publications/' | relative_url }}#projects">All AI safety work</a></p>
-</section>
-{% endif %}
-
-<section class="home-sec" id="contact">
-  <h2>Connect with me</h2>
-  {% if h.short_bio != "" %}<p class="short-bio">{{ h.short_bio }}</p>{% endif %}
-  <div class="connect-groups">
-    <div><h3>Writing</h3><ul class="social">
-      <li><a class="social-btn" href="{{ h.contact.substack }}">{% include icons/substack.svg %}<span>Substack</span></a></li>
-      <li><a class="social-btn" href="{{ h.contact.lesswrong }}">{% include icons/lesswrong.svg %}<span>LessWrong</span></a></li>
-      <li><a class="social-btn" href="{{ '/writing/' | relative_url }}"><span>All writing</span></a></li>
-    </ul></div>
-    <div><h3>LinkedIn</h3><ul class="social">
-      <li><a class="social-btn" href="{{ h.contact.linkedin }}">{% include icons/linkedin.svg %}<span>LinkedIn</span></a></li>
-    </ul></div>
-    <div><h3>GitHub / code</h3><ul class="social">
-      <li><a class="social-btn" href="{{ h.contact.github }}">{% include icons/github.svg %}<span>GitHub</span></a></li>
-    </ul></div>
-    {% if h.contact.x != "" or h.contact.youtube != "" %}<div><h3>Video and posts</h3><ul class="social">
-      {% if h.contact.x != "" %}<li><a class="social-btn" href="{{ h.contact.x }}">{% include icons/x.svg %}<span>X</span></a></li>{% endif %}
-      {% if h.contact.youtube != "" %}<li><a class="social-btn" href="{{ h.contact.youtube }}">{% include icons/youtube.svg %}<span>YouTube</span></a></li>{% endif %}
-    </ul></div>{% endif %}
-    {% if h.contact.email != "" %}{% assign em = h.contact.email | split: "@" %}<div><h3>Email</h3><p>{{ em[0] }} [at] {{ em[1] }}</p></div>{% endif %}
-  </div>
-</section>
+{% include timeline.html tag="" %}

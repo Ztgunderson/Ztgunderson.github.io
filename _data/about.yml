@@ -1,0 +1,32 @@
+# Overall home page (/): your full history. YOUR WORDS go here; blank fields are hidden.
+# AI safety has its own landing page at /ai-safety/, tailored to your AI safety tracks.
+
+headline: "Zachary Gunderson"
+# draft (AI), Dec 16 2026, built from your timeline tracks: reword in your own words.
+bio: "I'm a computer engineer from Madison, Wisconsin. I studied computer engineering and computer sciences at UW–Madison, worked in embedded test engineering, and founded Gundy Neural Designs, where I shipped a production computer-vision system. Since July 2026 I've worked full time on AI safety, mostly on compute verification and advocacy."
+
+# One card per side of your work. Order = order on the page.
+sides:
+  - title: "AI safety"
+    blurb: "Compute verification research, mentored by Paul Wang, and federal advocacy with the ControlAI Wisconsin Citizen Group."
+    url: "/ai-safety/"
+    label: "AI safety page"
+  - title: "Technical governance"
+    blurb: "Compute verification and AI futures training, evaluation research, and AI policy organizing, as a timeline."
+    url: "/safety-gov/"
+    label: "Technical governance view"
+  - title: "Founder"
+    blurb: "Gundy Neural Designs, Layterms, and other things I've started."
+    url: "/founder/"
+    label: "Founder view"
+  - title: "Engineering"
+    blurb: "UW–Madison, Extreme Engineering Solutions, Exact Sciences, Badger Solar Racing, and production edge AI."
+    url: "/publications/#projects"
+    label: "Projects and code"
+  - title: "Writing"
+    blurb: "Posts on LessWrong and Substack about compute verification, advocacy and physical AI safety."
+    url: "/writing/"
+    label: "All writing"
+
+# Outside work. Your words; blank = hidden.
+personal: "Varsity wrestling and football in high school, and a long run of hands-on jobs along the way."

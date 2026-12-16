@@ -213,6 +213,7 @@ html { scrollbar-color: var(--blue) transparent; scrollbar-width: thin; }
 
 /* Research home page */
 .intro .mission { color: var(--ink); font-size: 1.3rem; font-weight: 500; margin: 0 0 0.75rem; }
+.intro .why { max-width: 46rem; margin: 0 0 1rem; line-height: 1.55; }
 .intro .jump { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin-top: 1.25rem; font-weight: 500; }
 .home-sec { padding-top: 2.75rem; }
 .home-sec h2 { border-top: 3px solid var(--divider); padding-top: 0.6rem; font-family: var(--mono); font-weight: 600; font-size: 1.15rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); margin: 0 0 1rem; }
@@ -292,3 +293,11 @@ time { white-space: nowrap; }
 
 /* The mission line is the page's h1; the name is already in the site header */
 .intro h1.mission { max-width: none; font-size: clamp(1.7rem, 3.2vw, 2.3rem); line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 0.75rem; }
+
+/* About page: one card per side of the work */
+.sides { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+.side-card { display: block; border: 1px solid var(--divider); border-radius: 8px; padding: 1rem 1.1rem; color: var(--ink); text-decoration: none; }
+.side-card:hover, .side-card:focus-visible { border-color: var(--ink); }
+.side-card h3 { margin: 0 0 0.35rem; }
+.side-card p { margin: 0 0 0.6rem; }
+.side-card .side-link { font-weight: 500; }

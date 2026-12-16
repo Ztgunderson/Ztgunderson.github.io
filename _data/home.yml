@@ -1,4 +1,4 @@
-# Research home page (/). YOUR WORDS go here.
+# AI safety landing page (/ai-safety/). YOUR WORDS go here.
 # Rule: any field left blank ("") is hidden on the site, so you can publish
 # with only some sections filled in. Prompts are in the comments above each field.
 
@@ -9,8 +9,11 @@
 # Previous (Oct 14): "Make sure edge robots are monitored, because continual
 # learning and automated data collection make traditional AI safety risks worse."
 # Previous (Oct 16, your words): "Edge AI engineer working on AI safety. Creating monitoring methods and evaluations for robotics and agents."
-# draft (AI), Dec 16 2026, from brand/copy.md in the cv repo: reword in your own words.
-mission: "Checking what AI hardware is used for without trusting whoever runs it, so a pause or international agreement can be enforced."
+# Previous (Dec 16, AI draft): "Checking what AI hardware is used for without trusting whoever runs it, so a pause or international agreement can be enforced."
+# Dec 16 2026, your words.
+mission: "\u201CWe should trust but verify frontier labs with software verification regimes!\u201D"
+# The paragraph under the mission line. Your words, Dec 16 2026 (spelling and grammar fixes only). Blank = hidden.
+why: "Race dynamics and low penalties, set against the jackpot of superintelligence, favor those who race ahead. We cannot build policies that rely on traditional human labor and trust that actors will work in good faith. It could take only one executive with a powerful AI model to steer the direction of the future, but with verification we can begin to detect fraud and create an assurance-game dynamic for frontier labs. I recommend trusting frontier developers, with one safeguard: a software verification system that streams information to third-party auditors acting on behalf of government agencies."
 # "Now" banner (Neel Nanda pins one call to action above everything). Your words.
 # e.g. what you're doing this month + one ask. Leave text blank to hide.
 now:
@@ -30,14 +33,16 @@ pitch:
   # Oct 16, your words verbatim (spelling fixes only: Transiioning -> Transitioning).
   # Previous who_i_am (Oct 16, your words): "Edge AI engineer working on Physical AI safety for Generalist Robotics. ..."
   # draft (AI), Dec 16 2026 for who_i_am, scope and how_i_can_help:
-  who_i_am: "Hardware and edge AI engineer working on compute verification, mentored by Paul Wang, and a constituent advocate with the <a href=\"https://act.controlai.org/groups/wisconsin\">ControlAI Wisconsin Citizen Group</a>. Earlier research on <a href=\"/#projects\">monitoring agents and robots</a>."
+  who_i_am: "Hardware and edge AI engineer working on compute verification, mentored by Paul Wang, and a constituent advocate with the <a href=\"https://act.controlai.org/groups/wisconsin\">ControlAI Wisconsin Citizen Group</a>. Earlier research on <a href=\"/ai-safety/#projects\">monitoring agents and robots</a>."
   old_who_i_am: "Edge AI engineer working on Physical AI safety for Generalist Robotics. Track record of deploying computer vision projects in production. Researcher on Physical AI Safety through <a href=\"/#projects\">hackathons</a>, <a href=\"/publications/#writing\">workshop papers</a>, and <a href=\"/publications/#projects\">public code</a>."
   # Shown as "What I do". Previous one-liner (Oct 15 v2): "Using edge based small trusted models to monitor misalignment or
   # prevent misuse on cloud models and RFM in generalist robotic tasks."
-  scope: "I test whether software checks can show what AI hardware is used for, including against distributed training, and explain the results to lawmakers."
+  # Dec 16 2026, your edit.
+  scope: "I test whether software checks can show what AI hardware is used for, including against distributed training, and explain the results through advocacy."
   # Previous scope (your words): "I build monitoring methods and evaluations to improve AI oversight deployed in robotics and agent systems."
   # Oct 16 v2, your words (spelling fixes only: foudnation, creaing, polcies, evaultion).
-  how_i_can_help: "If you are weighing a verification proposal or a compute agreement, I can test whether it holds on real hardware and explain it to a non-technical audience."
+  # Dec 16 2026, your words (spelling only).
+  how_i_can_help: "I am a generalist who enables the mathematicians and policy leads guiding the future of verification regimes. If you need help creating working proofs of concept, I can help!"
   old_how_i_can_help: "If you are building simulations to monitor robotic foundation models or agentic systems creating policies for robotic movements, I can help ensure AI safety test cases are monitored through system one auditing methods, baseline ML methods, and better evaluation designs."
 
 # Scope: one sentence on what you work on, then 2-4 short "in" and "not now" items.
