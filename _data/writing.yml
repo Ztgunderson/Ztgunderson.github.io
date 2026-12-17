@@ -12,7 +12,7 @@
 # 5. venue: Substack | LessWrong | EA Forum | other.  image: optional cover, e.g. assets/posts/x.jpg
 
 - status: published
-  title: "Here is what I think about rash software compute verification strategy"
+  title: "Here is what I think about software compute verification strategy"
   section: Governance
   venue: Substack
   date: "2026-12-16"
